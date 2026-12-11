@@ -63,6 +63,12 @@ More at **[sayedbilal.com/articles](https://www.sayedbilal.com/articles)**
 </picture>
 </p>
 
+<!-- METRICS:START (remove this block if METRICS_TOKEN is not set up) -->
+<p align="center">
+  <img src="/github-metrics.svg" alt="GitHub metrics: activity, isometric contribution calendar, languages and habits" width="480" />
+</p>
+<!-- METRICS:END -->
+
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sayedbilalhussain/sayedbilalhussain/output/github-snake-dark.svg" />
