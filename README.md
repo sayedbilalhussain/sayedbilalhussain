@@ -8,6 +8,8 @@ At **Smart Cube Information Technology** I build enterprise-grade, agentic-AI sy
 
 > Most of my professional work is closed-source client work, so it isn't public here. The case studies are on my portfolio.
 
+**Sample code:** [dotnet-enterprise-rag-sample](https://github.com/sayedbilalhussain/dotnet-enterprise-rag-sample): permission-aware RAG in .NET 10 with Azure AI Foundry, Azure AI Search and Ollama.
+
 ## 🛠️ What I work with
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
