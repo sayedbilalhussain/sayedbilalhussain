@@ -39,11 +39,9 @@ jobs:
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
 
-          # Most-used languages across owned, non-fork repos (cheap default algorithm, no cloning)
-          plugin_languages: yes
-          plugin_languages_sections: most-used
-          plugin_languages_limit: 8
-          plugin_languages_threshold: 2%
+          # Languages bar turned off (Dec 11): public repos are older PHP/Laravel work and don't
+          # reflect the current .NET/C#/React/agentic-AI stack, which is mostly private.
+          plugin_languages: no
 
           # Coding habits: "facts" only (charts need repo cloning, so they stay off)
           plugin_habits: yes
@@ -54,3 +52,48 @@ jobs:
 
           # A missing scope shows a small error box in the card instead of failing the run
           plugins_errors_fatal: no
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
