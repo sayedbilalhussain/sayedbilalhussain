@@ -1,10 +1,8 @@
-<!-- Profile README draft for github.com/sayedbilalhussain/sayedbilalhussain (create a PUBLIC repo with this exact name and put this as README.md). -->
-
 # Hi, I'm Sayed Bilal Hussain Shah 👋
 
 **Senior Software Engineer · .NET · Azure · Enterprise Software · AI**
 
-I've spent 8+ years in production software engineering across enterprise systems, full-stack applications, APIs and cloud. These days I build AI-enabled business applications.
+I've spent 8+ years in production software engineering across enterprise systems, full-stack applications, APIs and cloud. These days I build AI-enabled business applications, using **Ollama** and **Azure AI Foundry** across local development and production.
 
 At **Smart Cube Information Technology** I build enterprise-grade, agentic-AI systems on **ASP.NET Core (.NET 8/10)**, **React** and **microservices**. That includes government healthcare portals for **Emirates Health Services (UAE)**, with **Azure OpenAI** and the **Microsoft Agent Framework** powering in-app assistance.
 
@@ -17,6 +15,7 @@ At **Smart Cube Information Technology** I build enterprise-grade, agentic-AI sy
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat&logo=dotnet&logoColor=white)
 ![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
 ![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-0078D4?style=flat&logo=openai&logoColor=white)
+![Azure AI Foundry](https://img.shields.io/badge/Azure_AI_Foundry-0078D4?style=flat&logo=microsoftazure&logoColor=white)
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat&logo=azuredevops&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
@@ -27,14 +26,14 @@ At **Smart Cube Information Technology** I build enterprise-grade, agentic-AI sy
 
 - **Backend:** C#, ASP.NET Core, REST APIs, microservices, Laravel/PHP
 - **Frontend:** React, TypeScript, Vue.js, .NET MAUI
-- **AI and agentic engineering:** Azure OpenAI Service, Microsoft Agent Framework, Retrieval-Augmented Generation (RAG), Ollama (local LLMs)
+- **AI and agentic engineering:** Azure OpenAI Service, Azure AI Foundry, Microsoft Agent Framework, Retrieval-Augmented Generation (RAG), Ollama (local and production)
 - **Cloud and DevOps:** Microsoft Azure, AWS, Azure DevOps CI/CD
 - **Data:** SQL Server, relational database design and query optimization
 
 ## 🏗️ What I build
 
 - **Enterprise healthcare portals:** the EHS Fitness Test Centers and Health Card Renewal portals for Emirates Health Services, built on React + ASP.NET Core microservices with Azure OpenAI-powered assistance.
-- **Agentic AI applications:** a conversational support agent on the Microsoft Agent Framework, self-hosted on Ollama across multiple local LLMs.
+- **Agentic AI applications:** a conversational support agent on the Microsoft Agent Framework, self-hosted on Ollama across multiple local LLMs. I use both Ollama and Azure AI Foundry, locally and in production, depending on each solution's needs.
 - **Large-event and access systems:** the Dubai Airshow Pass Management System, on React, ASP.NET Core (.NET 10) and microservices.
 - **Cross-platform apps:** a .NET MAUI card-printing application integrated with enterprise backends.
 
@@ -51,6 +50,26 @@ At **Smart Cube Information Technology** I build enterprise-grade, agentic-AI sy
 <!-- ARTICLES:END -->
 
 More at **[sayedbilal.com/articles](https://www.sayedbilal.com/articles)**
+
+## 📊 GitHub stats
+
+> Most of my work happens in private client repositories, so these charts show contribution counts (private work included, without any code or repo names) plus my public repos.
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=sayedbilalhussain&theme=microsoft-dark&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=sayedbilalhussain&theme=microsoft&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" />
+  <img alt="GitHub contribution streak for sayedbilalhussain" src="https://streak-stats.demolab.com?user=sayedbilalhussain&theme=microsoft&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" />
+</picture>
+</p>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sayedbilalhussain/sayedbilalhussain/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sayedbilalhussain/sayedbilalhussain/output/github-snake.svg" />
+  <img alt="Contribution graph snake animation" src="https://raw.githubusercontent.com/sayedbilalhussain/sayedbilalhussain/output/github-snake.svg" />
+</picture>
+</p>
 
 ## 🤝 Connect
 
