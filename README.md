@@ -35,7 +35,7 @@ At **Smart Cube Information Technology** I build enterprise-grade, agentic-AI sy
 ## 🏗️ What I build
 
 - **Enterprise healthcare portals:** the EHS Fitness Test Centers and Health Card Renewal portals for Emirates Health Services, built on React + ASP.NET Core microservices with Azure OpenAI-powered assistance.
-- **Agentic AI applications:** a conversational support agent on the Microsoft Agent Framework, self-hosted on Ollama across multiple local LLMs. I use both Ollama and Azure AI Foundry, locally and in production, depending on each solution's needs.
+- **Agentic AI applications:** a conversational support agent on the Microsoft Agent Framework, running on Ollama and self-hosting multiple LLMs rather than a single external model. I use both Ollama and Azure AI Foundry, locally and in production, depending on each solution's needs.
 - **Large-event and access systems:** the Dubai Airshow Pass Management System, on React, ASP.NET Core (.NET 10) and microservices.
 - **Cross-platform apps:** a .NET MAUI card-printing application integrated with enterprise backends.
 
@@ -44,11 +44,12 @@ At **Smart Cube Information Technology** I build enterprise-grade, agentic-AI sy
 ## ✍️ Latest articles
 
 <!-- ARTICLES:START -->
-- [Enterprise RAG Architecture: Azure OpenAI & ASP.NET Core](https://www.sayedbilal.com/articles/enterprise-rag-architecture)
+- [Enterprise RAG Architecture with Azure OpenAI and .NET](https://www.sayedbilal.com/articles/enterprise-rag-architecture)
 - [AI-Powered Workflow Automation with Ollama and Azure OpenAI](https://www.sayedbilal.com/articles/ai-powered-workflow-automation-with-ollama-and-azure-openai)
 - [Production-Ready AI Assistants with ASP.NET Core](https://www.sayedbilal.com/articles/production-ready-ai-assistants-with-aspnet-core)
-- [Azure Application Architecture](https://www.sayedbilal.com/articles/azure-application-architecture)
 - [Modern Enterprise Applications with .NET](https://www.sayedbilal.com/articles/modern-enterprise-applications-with-net)
+- [Azure Application Architecture](https://www.sayedbilal.com/articles/azure-application-architecture)
+- [REST API Architecture](https://www.sayedbilal.com/articles/rest-api-architecture)
 <!-- ARTICLES:END -->
 
 More at **[sayedbilal.com/articles](https://www.sayedbilal.com/articles)**
@@ -82,4 +83,5 @@ More at **[sayedbilal.com/articles](https://www.sayedbilal.com/articles)**
 ## 🤝 Connect
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-sayedbilal.com-0A66C2?style=flat&logo=googlechrome&logoColor=white)](https://www.sayedbilal.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sayed_Bilal_Hussain_Shah-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sayed-bilal-hussain-shah-06283715a/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sayed_Bilal_Hussain_Shah-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sayed-bilal-hussain-shah-06283715a)
+[![Recruiter Mode](https://img.shields.io/badge/Recruiter_Mode-one--page_summary-512BD4?style=flat&logo=readthedocs&logoColor=white)](https://www.sayedbilal.com/recruiter-mode)
