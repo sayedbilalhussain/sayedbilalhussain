@@ -61,7 +61,7 @@ More at **[sayedbilal.com/articles](https://www.sayedbilal.com/articles)**
   <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=sayedbilalhussain&theme=microsoft&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" />
   <img alt="GitHub contribution streak for sayedbilalhussain" src="https://streak-stats.demolab.com?user=sayedbilalhussain&theme=microsoft&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" />
 </picture>
-</p>
+  <img src="/github-metrics.svg" alt="GitHub metrics: activity, isometric contribution calendar and habits" width="480" />
 
 <!-- METRICS:START (remove this block if METRICS_TOKEN is not set up) -->
 <p align="center">
