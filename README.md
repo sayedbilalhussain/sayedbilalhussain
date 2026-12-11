@@ -60,24 +60,54 @@ More at **[sayedbilal.com/articles](https://www.sayedbilal.com/articles)**
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=sayedbilalhussain&theme=microsoft-dark&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" />
   <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=sayedbilalhussain&theme=microsoft&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" />
   <img alt="GitHub contribution streak for sayedbilalhussain" src="https://streak-stats.demolab.com?user=sayedbilalhussain&theme=microsoft&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" />
-</picture>
-  <img src="/github-metrics.svg" alt="GitHub metrics: activity, isometric contribution calendar and habits" width="480" />
+</picture>picture>
+</p>p>
 
 <!-- METRICS:START (remove this block if METRICS_TOKEN is not set up) -->
 <p align="center">
-  <img src="/github-metrics.svg" alt="GitHub metrics: activity, isometric contribution calendar, languages and habits" width="480" />
-</p>
+  <img src="/github-metrics.svg" alt="GitHub metrics: activity, isometric contribution calendar and habits" width="480" />
+</p>p>
 <!-- METRICS:END -->
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sayedbilalhussain/sayedbilalhussain/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sayedbilalhussain/sayedbilalhussain/output/github-snake.svg" />
-  <img alt="Contribution graph snake animation" src="https://raw.githubusercontent.com/sayedbilalhussain/sayedbilalhussain/output/github-snake.svg" />
-</picture>
-</p>
+<p align="center"></picture>
 
-## 🤝 Connect
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-sayedbilal.com-0A66C2?style=flat&logo=googlechrome&logoColor=white)](https://www.sayedbilal.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sayed_Bilal_Hussain_Shah-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sayed-bilal-hussain-shah-06283715a/)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
