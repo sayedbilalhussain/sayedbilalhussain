@@ -39,9 +39,9 @@ jobs:
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
 
-          # Languages bar turned off (Dec 11): public repos are older PHP/Laravel work and don't
-          # reflect the current .NET/C#/React/agentic-AI stack, which is mostly private.
-          plugin_languages: no
+          # Languages bar back on (Dec 11): public C# now exists (dotnet-enterprise-rag-sample).
+          # It counts public repos only, so older PHP/Laravel work still shows alongside it.
+          plugin_languages: yes
 
           # Coding habits: "facts" only (charts need repo cloning, so they stay off)
           plugin_habits: yes
