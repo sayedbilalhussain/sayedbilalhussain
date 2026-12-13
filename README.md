@@ -44,6 +44,7 @@ At **Smart Cube Information Technology** I build enterprise-grade, agentic-AI sy
 ## ✍️ Latest articles
 
 <!-- ARTICLES:START -->
+- [Human-in-the-Loop AI Agents with Microsoft Agent Framework](https://www.sayedbilal.com/articles/human-in-the-loop-ai-agents-microsoft-agent-framework)
 - [Enterprise RAG Architecture with Azure OpenAI and .NET](https://www.sayedbilal.com/articles/enterprise-rag-architecture)
 - [AI-Powered Workflow Automation with Ollama and Azure OpenAI](https://www.sayedbilal.com/articles/ai-powered-workflow-automation-with-ollama-and-azure-openai)
 - [Production-Ready AI Assistants with ASP.NET Core](https://www.sayedbilal.com/articles/production-ready-ai-assistants-with-aspnet-core)
