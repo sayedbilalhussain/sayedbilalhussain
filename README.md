@@ -84,5 +84,5 @@ More at **[sayedbilal.com/articles](https://www.sayedbilal.com/articles)**
 ## 🤝 Connect
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-sayedbilal.com-0A66C2?style=flat&logo=googlechrome&logoColor=white)](https://www.sayedbilal.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sayed_Bilal_Hussain_Shah-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sayed-bilal-hussain-shah-06283715a)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sayed_Bilal_Hussain_Shah-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sayedbilalhussain)
 [![Recruiter Mode](https://img.shields.io/badge/Recruiter_Mode-one--page_summary-512BD4?style=flat&logo=readthedocs&logoColor=white)](https://www.sayedbilal.com/recruiter-mode)
